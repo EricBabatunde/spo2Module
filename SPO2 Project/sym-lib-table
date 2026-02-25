@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "spo2Custom library")(type "KiCad")(uri "${KIPRJMOD}/spo2Custom library.kicad_sym")(options "")(descr ""))
+)

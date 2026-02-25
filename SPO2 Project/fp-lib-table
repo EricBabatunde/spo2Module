@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "spo2Footprints")(type "KiCad")(uri "${KIPRJMOD}/spo2Footprints.pretty")(options "")(descr ""))
+)
